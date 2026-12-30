@@ -12,21 +12,19 @@ I'm interested in web development, backend systems and software testing. I enjoy
 
 ### 💻 Technologies I've Worked With
 
-**Frontend**
+<p>
+  <b>Frontend</b>&emsp;&emsp;&emsp;&emsp;&emsp;
+  <b>Backend / Database</b>&emsp;&emsp;
+  <b>DevOps / Tools</b>
+</p>
 
-<img height="34" src="https://skillicons.dev/icons?i=html,css,js,ts,react" />
-
-**Backend & Database**
-
-<img height="34" src="https://skillicons.dev/icons?i=php,nodejs,express,mysql,supabase" />
-
-**DevOps & Tools**
-
-<img height="34" src="https://skillicons.dev/icons?i=git,github,docker,prometheus,grafana" />
-
-### 📊 Language Overview
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=EmreArabacii&layout=compact&theme=tokyonight&hide_border=true)
+<p>
+  <img width="145" src="https://skillicons.dev/icons?i=html,css,js,ts,react" />
+  &emsp;
+  <img width="145" src="https://skillicons.dev/icons?i=php,nodejs,express,mysql,supabase" />
+  &emsp;
+  <img width="145" src="https://skillicons.dev/icons?i=git,github,docker,prometheus,grafana" />
+</p>
 
 ### 🌐 Let's Connect
 
