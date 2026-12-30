@@ -14,7 +14,7 @@ I'm interested in web development, backend systems and software testing. I enjoy
 
 <p>
   <b>Frontend</b>&emsp;&emsp;&emsp;&emsp;&emsp;
-  <b>Backend / Database</b>&emsp;&emsp;
+  <b>    Backend / Database</b>&emsp;&emsp;
   <b>DevOps / Tools</b>
 </p>
 
