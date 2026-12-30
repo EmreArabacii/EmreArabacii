@@ -1,24 +1,25 @@
-# Hi, I'm Emre Berk Arabacı
+# Emre Berk Arabacı
 
-I'm a final-year Software Engineering student at Istanbul Nişantaşı University.
+**Final-Year Software Engineering Student**  
+Istanbul Nişantaşı University
 
-I'm interested in web development, backend systems and software testing. I enjoy learning new technologies and improving my skills through practical projects.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/emre-berk-arabac%C4%B1-6ba02a393/)
 
-I'm currently looking for a software engineering internship.
+### About Me
 
-### Projects
+I enjoy building applications, discovering new technologies and understanding how software works. My main interests are web development, backend systems and software testing.
 
-- [Coffee Shop](https://github.com/EmreArabacii/CoffeeShop-Ecommerce) — Full-stack e-commerce application using PHP and MySQL.
-- [Task API](https://github.com/EmreArabacii/TaskAPI-DevOps) — REST API with Docker, CI and monitoring tools.
-- **FitTrack** — AI-assisted fitness and nutrition tracking application. Graduation project (private repository).
+Currently seeking a software engineering internship.
 
 ### Technologies I've Worked With
 
-- HTML, CSS, JavaScript, PHP
-- React, TypeScript, Node.js
-- MySQL, Supabase
-- Git, GitHub, Docker
+| Area | Technologies |
+|---|---|
+| Frontend | ![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react) |
+| Backend | ![Backend](https://skillicons.dev/icons?i=php,nodejs,express) |
+| Database | ![Database](https://skillicons.dev/icons?i=mysql,supabase) |
+| DevOps & Tools | ![Tools](https://skillicons.dev/icons?i=git,github,docker,prometheus,grafana) |
 
-### Contact
+### Language Overview
 
-- [LinkedIn](https://www.linkedin.com/in/emre-berk-arabac%C4%B1-6ba02a393/)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=EmreArabacii&layout=compact&theme=github_dark&hide_border=true)
